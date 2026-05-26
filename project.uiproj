@@ -1,0 +1,6 @@
+{
+  "Name": "Uipath-RPA_CICD_Project",
+  "ProjectType": "Process",
+  "Description": "Uipath-RPA_CICD_Project",
+  "MainFile": "Main.xaml"
+}
